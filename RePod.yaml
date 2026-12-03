@@ -234,8 +234,12 @@ Hatsune Miku Project Diva Mega Mix+:
   song_difficulty_rating_min: six
   song_difficulty_rating_max: nine
   grade_needed: standard
+  goal_mode:
+    leeks: 3
+    percentage: 2
+  goal_percentage: 60 # 50-60-100
   leek_count_percentage: 25
-  leek_win_count_percentage: 85 # 50-100
+  leek_win_count_percentage: 85 # 50-80-100
   include_songs_percentage: 39
   include_songs: []
   exclude_songs:
