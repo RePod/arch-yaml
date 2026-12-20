@@ -20,6 +20,7 @@ game:
   Hatsune Miku Project Diva Mega Mix+: 0   # Custom https://github.com/Cynichill/DivaAPworld/releases/latest
   Jigsaw: 1                                # Unsupported https://github.com/spineraks-org/ArchipelagoJigsaw/releases/latest
   MegaMan Battle Network 3: 9
+  MegaMan Battle Network 6: 9              # Custom https://github.com/RischDev/Archipelago/releases/latest
   Muse Dash: 0
   Ori and the Blind Forest: 9              # Custom https://github.com/c-ostic/Archipelago/releases/latest
   Ori and the Will of the Wisps: 9         # Custom https://github.com/Satisha10/APwotw_release/releases/latest
@@ -304,6 +305,18 @@ MegaMan Battle Network 3:
   extra_ranks: 1
   include_jobs: false
   trade_quest_hinting: full
+MegaMan Battle Network 6:
+  progression_balancing: random
+  accessibility: random
+  game_version: random # gregar, falzar
+  include_jobs: true
+  include_graveyard: true
+  include_ex_bosses: true
+  include_sp_bosses: false
+  include_virus_battler: false
+  include_bass_bx: false
+  include_protoman_fz: false
+  trade_quest_hinting: full # none, partial, full
 Muse Dash:
   # https://archipelago.gg/tutorial/Muse%20Dash/setup/en
   # Every time I look there's an update that breaks EVERYTHING but the options are sound.
@@ -1675,6 +1688,11 @@ triggers:
     options:
       null:
         name: RePodBN3{NUMBER}
+  - option_name: game
+    option_result: MegaMan Battle Network 6
+    options:
+      null:
+        name: RePodBN6{NUMBER}
   - option_name: game
     option_result: Muse Dash
     options:
