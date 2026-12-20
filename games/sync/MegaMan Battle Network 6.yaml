@@ -1,0 +1,31 @@
+name: RePod{NUMBER}
+game: MegaMan Battle Network 6
+async: false
+per_game_name: true
+description: "Custom https://github.com/RischDev/Archipelago/releases/latest"
+weight: 9
+
+MegaMan Battle Network 6:
+  progression_balancing: random
+  accessibility: random
+  game_version: random # gregar, falzar
+  include_jobs: true
+  include_graveyard: true
+  include_ex_bosses: true
+  include_sp_bosses: false
+  include_virus_battler: false
+  include_bass_bx: false
+  include_protoman_fz: false
+  trade_quest_hinting: full # none, partial, full
+
+triggers:
+  - option_name: game
+    option_result: MegaMan Battle Network 6
+    options:
+      null:
+        name: RePodBN6{NUMBER}
+  - option_name: per_game_name
+    option_result: false
+    options:
+      null:
+        name: RePod{NUMBER}
